@@ -19,7 +19,7 @@ The goal of this project was to reproduce the same functionality and user experi
 
 
 
-## Save / Load Behavior (Important)
+## Save / Load Behavior
 
 This application uses **JSONPlaceholder**, a demo API.
 
