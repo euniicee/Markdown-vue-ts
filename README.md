@@ -1,10 +1,10 @@
-# Vue 3 + TypeScript + Vite
+# VueJS
 
-# Markdown Editor – Vue 3 + TypeScript
+# Markdown Editor – VueJS
 
-This project is a Vue.js + TypeScript conversion of my second-semester Markdown Editor exam, originally implemented in React.
+This project is a Vue 3 (Vue.js) + TypeScript conversion of my second-semester Markdown Editor exam, originally implemented in React.
 
-The goal of this project was to reproduce the same functionality and user experience using Vue 3
+The goal of this project was to reproduce the same functionality and user experience using Vue 3.
 
 
 ## Features
@@ -48,4 +48,4 @@ npm run dev
 
 ## Deployment
 This project is deployed using 
-Live Demo: ()
+Live Demo: (https://markdownassessment.netlify.app)
